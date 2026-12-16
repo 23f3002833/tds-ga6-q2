@@ -1,1 +1,4 @@
-Python script to extract data from chart.
+Automated extraction script instructions:
+1. Open the interactive chart page when active.
+2. Extract the JSON data mapping date codes to whole-dollar integers.
+3. Publish report.json.
