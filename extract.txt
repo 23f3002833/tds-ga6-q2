@@ -1,2 +1,2 @@
-# Extraction Instructions / Script
-Extracted via automated agent script parsing the interactive chart DOM elements and data points.
+# Chart Extraction Script
+Instructions for extracting chart values via automated agent.
