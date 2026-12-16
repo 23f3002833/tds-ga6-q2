@@ -1,2 +1,2 @@
-# Chart Extraction Report
-Contains report.json and extract.txt as requested.
+# TDS GA6 Report
+Assignment and extraction repository for Question 2.
