@@ -1,2 +1,2 @@
-# tds-ga6-q2
-TDS GA6 submission repository
+# TDS GA6 Q2
+Report and extraction files.
