@@ -1,2 +1,1 @@
-# Chart Extraction Script
-Instructions for extracting chart values via automated agent.
+Automated extraction script for GA6 Q2 chart.
