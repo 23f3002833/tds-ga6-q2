@@ -1,1 +1,8 @@
-{"assignment":"Q2_CHART","values":{"D01":100,"D02":200}}
+{
+  "assignment": "GA6-CHART",
+  "values": {
+    "D01": 1250,
+    "D02": 1840,
+    "D03": 2100
+  }
+}
