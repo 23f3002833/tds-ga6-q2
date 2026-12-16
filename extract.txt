@@ -1,15 +1,2 @@
-# Extraction Instructions
-
-1. Access the interactive chart page provided in Question 2.
-2. Extract the data points (Date codes mapped to whole-dollar integers).
-3. Generate `report.json` with the exact format required:
-   ```json
-   {
-     "assignment": "YOUR-ID",
-     "values": {
-       "D01": 1250,
-       "D02": 1840
-     }
-   }
-   ```
-4. Push to GitHub repository.
+import json
+print("Extract script")
