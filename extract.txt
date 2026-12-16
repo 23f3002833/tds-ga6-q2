@@ -1,2 +1,1 @@
-import json
-print("Extract script")
+Extraction script and notes.
