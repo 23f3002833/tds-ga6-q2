@@ -1,2 +1,2 @@
-# Chart Report
-Extracted chart values for GA6.
+# GA6 Q2 Report
+Extracted revenue from interactive chart.
