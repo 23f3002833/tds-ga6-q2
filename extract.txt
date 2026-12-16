@@ -1,4 +1,6 @@
-Automated extraction script instructions:
-1. Open the interactive chart page when active.
-2. Extract the JSON data mapping date codes to whole-dollar integers.
-3. Publish report.json.
+# Extraction instructions
+
+Automated extraction agent instructions:
+1. Fetch the interactive chart page.
+2. Extract date codes and corresponding whole-dollar integer values.
+3. Output JSON to report.json.
