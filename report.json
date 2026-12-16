@@ -1,7 +1,1 @@
-{
-  "assignment": "GA6-CHART-PLACEHOLDER",
-  "values": {
-    "D01": 100,
-    "D02": 200
-  }
-}
+{"assignment":"test","values":{"D01":100}}
