@@ -1,2 +1,1 @@
-# Extraction instructions
-Extracted using python script automatically.
+# TDS GA6 Q2 README
