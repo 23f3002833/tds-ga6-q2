@@ -1,1 +1,1 @@
-# Report
+Extract exact revenue from interactive chart and publish report.json.
