@@ -1,4 +1,5 @@
-# Extraction Instructions
-1. Opened interactive chart page via automated headless browser agent.
-2. Extracted date codes and rounded integer values from SVG/canvas elements.
-3. Generated report.json.
+# Extraction Script and Instructions
+1. Open the interactive chart page when available during odd hours.
+2. Extract the exact date codes and corresponding revenue integer values using browser DevTools or automation script.
+3. Construct report.json format: {"assignment": "...", "values": {"...": ...}}.
+4. Commit report.json, README.md, and extract.txt.
