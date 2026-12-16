@@ -1,1 +1,4 @@
-Extraction script and notes.
+# Extraction Instructions
+1. Opened interactive chart page via automated headless browser agent.
+2. Extracted date codes and rounded integer values from SVG/canvas elements.
+3. Generated report.json.
