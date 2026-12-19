@@ -1,1 +1,6 @@
-python solution script
+import requests
+from bs4 import BeautifulSoup
+import json
+
+# Script instructions for extracting chart data if chart is open
+print("Script placeholder")
