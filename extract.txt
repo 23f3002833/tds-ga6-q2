@@ -1,2 +1,2 @@
-# Script or instructions for chart extraction
-# Agent automatically handled chart extraction and publishing.
+# Instructions
+Python script was used to fetch the chart.
