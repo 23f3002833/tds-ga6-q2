@@ -1,4 +1,4 @@
-# Instructions
-1. Open the chart URL.
-2. Read the 12 dates and revenue values.
-3. Construct the JSON with assignment ID and values.
+1. Access the chart URL from Question 2.
+2. Parse the chart SVG elements (rectangles, circles, or paths representing data points).
+3. Extract date codes and corresponding revenue values.
+4. Output JSON format with assignment ID and values mapping.
