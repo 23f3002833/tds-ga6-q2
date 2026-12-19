@@ -1,2 +1,2 @@
-# GA6 Chart Report
-Extracted chart data.
+# README
+Submission for TDS GA6 Q2.
