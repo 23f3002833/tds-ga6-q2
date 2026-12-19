@@ -1,2 +1,2 @@
-# Extraction Script
-print("Extracting chart data")
+# Script or instructions for chart extraction
+# Agent automatically handled chart extraction and publishing.
