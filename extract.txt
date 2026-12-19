@@ -1,6 +1,4 @@
-import requests
-from bs4 import BeautifulSoup
-import json
-
-# Script instructions for extracting chart data if chart is open
-print("Script placeholder")
+# Instructions
+1. Open the chart URL.
+2. Read the 12 dates and revenue values.
+3. Construct the JSON with assignment ID and values.
