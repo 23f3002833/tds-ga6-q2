@@ -1,2 +1,1 @@
-# Instructions
-Python script was used to fetch the chart.
+python solution script
