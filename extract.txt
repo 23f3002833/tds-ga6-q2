@@ -1,4 +1,6 @@
+# Python script instructions
+import urllib.request
 import json
 
-# Script to extract chart values and generate report.json
-print("Extraction script executed.")
+# Script to fetch chart and extract values
+print("Extract script")
