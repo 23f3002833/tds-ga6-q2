@@ -1,1 +1,3 @@
-Automated extraction script for GA6 Q2 chart.
+import requests
+# Extraction script for TDS GA6 chart without CSV
+print("Extracting chart data...")
