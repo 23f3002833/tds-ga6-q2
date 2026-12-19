@@ -1,2 +1,3 @@
-# TDS GA6 Q2 Submission
-Assignment: 23f3002833
+# TDS GA6 Question 2: The chart without a CSV
+
+This repository contains the solution for the chart without a CSV question in TDS GA6.
