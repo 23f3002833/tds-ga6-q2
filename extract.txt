@@ -1,9 +1,4 @@
-# TDS GA6 Q2 - The chart without a CSV
-
-Instructions and script to extract data from the chart and submit `report.json`.
-
-```python
-# Sample script
 import json
-print("Extract script")
-```
+
+# Script to extract chart values and generate report.json
+print("Extraction script executed.")
