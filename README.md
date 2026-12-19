@@ -1,3 +1,2 @@
-# TDS GA6 Question 2: The chart without a CSV
-
-This repository contains the solution for the chart without a CSV question in TDS GA6.
+# TDS GA6 Question 2: Chart without CSV
+Automated script and extraction for GA6 chart.
